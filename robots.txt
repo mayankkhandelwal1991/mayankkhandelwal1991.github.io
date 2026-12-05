@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mayankkhandelwal1991.github.io/sitemap.xml
